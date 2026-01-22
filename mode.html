@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Mode</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="mode-bg">
+
+
+<div class="overlay">
+<div class="mode-card neon">
+<h2>Select Word Length</h2>
+
+
+<div class="mode-buttons">
+<button onclick="startMode(4)">4 Letters</button>
+<button onclick="startMode(5)">5 Letters</button>
+<button onclick="startMode(6)">6 Letters</button>
+</div>
+</div>
+</div>
+
+
+<script>
+function startMode(n) {
+localStorage.setItem("wordLength", n);
+location.href = "game.html";
+}
+</script>
+
+
+</body>
+</html>

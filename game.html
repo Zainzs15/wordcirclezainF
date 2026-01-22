@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Play Game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="themeBody" class="dark">
+
+
+<div class="top-bar">
+<div>⏱️ <span id="time">120</span>s</div>
+<div>⭐ <span id="score">0</span></div>
+<button id="themeToggle">🌙 / ☀️</button>
+</div>
+
+
+<div class="word-box" id="wordBox"></div>
+
+
+<div class="circle neon" id="circle"></div>
+
+
+<div class="controls">
+<button onclick="clearWord()">Clear</button>
+<button id="shuffleBtn">🔁 Shuffle</button>
+
+</div>
+
+
+<div id="resultScreen" class="result-screen">
+<h1>Game Over 🎯</h1>
+<h2>Your Score: <span id="finalScore"></span></h2>
+<button onclick="location.href='index.html'">Play Again</button>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="Js/game.js"></script>
+
+</body>
+</html>
